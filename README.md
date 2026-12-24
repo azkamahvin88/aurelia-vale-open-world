@@ -1,5 +1,9 @@
 # Aurelia Vale — Open World
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/azkamahvin88/aurelia-vale-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/azkamahvin88/aurelia-vale-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
 [![make.fun](https://img.shields.io/badge/make.fun-open%20world%20bounty-ffd166)](https://make.fun/c/best-open-world-game-20261224-0000)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![offline](https://img.shields.io/badge/plays-offline-blue)](#play)
